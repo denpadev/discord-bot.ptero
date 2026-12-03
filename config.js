@@ -1,7 +1,7 @@
 module.exports = {
     uhq: "What",
     token: "",
-    color: "#cc00ff",
+    color: "#e905f5",
     owners: ["", ""],
     roleclient: "",
 
